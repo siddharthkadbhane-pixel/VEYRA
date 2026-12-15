@@ -4,9 +4,9 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Download — VEYRA</title>
-  <meta name="description" content="Download VEYRA for Windows and Android. Verified versions, system requirements, and honest release status." />
+  <meta name="description" content="Download VEYRA for Windows and Android from GitHub Releases. Verified versions, system requirements, and SHA-256 checksums." />
   <meta property="og:title" content="Download — VEYRA" />
-  <meta property="og:description" content="Official VEYRA download status for Windows Receiver and Android APK." />
+  <meta property="og:description" content="Official VEYRA download links for Windows Receiver and Android APK." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="/assets/favicon.ico" />
   <link rel="stylesheet" href="/styles.css" />
@@ -32,7 +32,7 @@
   <main>
     <div class="container page-head">
       <h1>Download VEYRA</h1>
-      <p class="lead">Install the receiver on your Windows PC and the sender on your Android phone. Only verified production releases are published here.</p>
+      <p class="lead">Install the receiver on your Windows PC and the sender on your Android phone via GitHub Releases (<span class="mono">v1.0.8</span>).</p>
     </div>
 
     <section class="band" style="border-top:none; padding-top:0;">
@@ -40,50 +40,48 @@
         <div class="grid-2">
           <!-- Windows -->
           <article class="card">
-            <span class="pill warning">Coming Soon · Microsoft Store</span>
+            <span class="pill warning">GitHub Release · Unsigned EXE</span>
             <h2>VEYRA Receiver for Windows</h2>
             <p>Native WPF desktop receiver with WebView2 video stage, QR pairing, Cinema Mode, and device management.</p>
             <div class="spec-list">
-              <div class="spec-row"><span>App version</span><span class="mono">1.0.0 (source)</span></div>
-              <div class="spec-row"><span>Platform</span><span>Windows (WPF · WebView2)</span></div>
-              <div class="spec-row"><span>Runtime</span><span>Microsoft Edge WebView2</span></div>
-              <div class="spec-row"><span>Network</span><span>Local Wi-Fi / hotspot</span></div>
-              <div class="spec-row"><span>Microsoft Store</span><span>Not yet published</span></div>
+              <div class="spec-row"><span>App version</span><span class="mono">1.0.0</span></div>
+              <div class="spec-row"><span>Platform</span><span>Windows 10/11 (win-x64)</span></div>
+              <div class="spec-row"><span>Requires</span><span>.NET 11 Desktop + WebView2</span></div>
+              <div class="spec-row"><span>Installer size</span><span class="mono">1.55 MB (1,626,112 B)</span></div>
+              <div class="spec-row"><span>SHA-256</span><span class="mono">D220E6B76B8BCB3C02928E80F14F1B24B3D71451B6BD3265513F6615726C054E</span></div>
+              <div class="spec-row"><span>Microsoft Store</span><span>Coming Soon (postponed)</span></div>
             </div>
-            <button class="btn btn-secondary" type="button" disabled aria-disabled="true">Microsoft Store — Coming Soon</button>
+            <div class="cta-row" style="margin-top:0;">
+              <a class="btn btn-primary" href="https://github.com/siddharthkadbhane-pixel/VEYRA/releases/download/v1.0.8/VEYRA-Windows-v1.0.0-Setup.exe" rel="noopener noreferrer">Download Windows Setup</a>
+            </div>
             <p class="notice">
-              No Microsoft Store link is shown yet because the listing has not been published. This page will update once the official Store listing is live.
+              <strong>Unsigned installer:</strong> Windows Defender SmartScreen may show <em>"Windows protected your PC"</em> on first run. Click <strong>More info → Run anyway</strong>. Microsoft Store publishing is postponed.
             </p>
           </article>
 
           <!-- Android -->
           <article class="card">
-            <span class="pill warning">Release Signing Pending</span>
+            <span class="pill success">Signed Release · v1.0.8</span>
             <h2>VEYRA for Android</h2>
             <p>Native Kotlin + Jetpack Compose sender for discovering, pairing, and mirroring your Android screen over local Wi-Fi.</p>
             <div class="spec-list">
               <div class="spec-row"><span>Package ID</span><span class="mono">com.universalcast.app</span></div>
-              <div class="spec-row"><span>Version name</span><span class="mono">1.0.8</span></div>
-              <div class="spec-row"><span>Version code</span><span class="mono">18</span></div>
+              <div class="spec-row"><span>Version</span><span class="mono">1.0.8 (code 18)</span></div>
               <div class="spec-row"><span>Minimum Android</span><span>Android 10 (API 29)</span></div>
               <div class="spec-row"><span>Architecture</span><span class="mono">arm64-v8a</span></div>
-              <div class="spec-row"><span>APK file size</span><span>Pending signed release</span></div>
-              <div class="spec-row"><span>Release date</span><span>Pending signed release</span></div>
-              <div class="spec-row"><span>SHA-256 checksum</span><span>Pending signed release</span></div>
+              <div class="spec-row"><span>APK file size</span><span class="mono">16.25 MB (17,044,543 B)</span></div>
+              <div class="spec-row"><span>SHA-256</span><span class="mono">B6A6CA9CC92A6E45DC960229966AA9C703FA43EA5854BF0E444E0FBE34AC4C92</span></div>
             </div>
             <div class="cta-row" style="margin-top:0;">
-              <button class="btn btn-secondary" type="button" disabled aria-disabled="true">Signed APK — Pending</button>
-              <a class="btn btn-secondary" href="https://github.com/siddharthkadbhane-pixel/VEYRA/releases" rel="noopener noreferrer">GitHub Releases</a>
+              <a class="btn btn-primary" href="https://github.com/siddharthkadbhane-pixel/VEYRA/releases/download/v1.0.8/VEYRA-Android-v1.0.8.apk" rel="noopener noreferrer">Download Android APK</a>
+              <a class="btn btn-secondary" href="https://github.com/siddharthkadbhane-pixel/VEYRA/releases/tag/v1.0.8" rel="noopener noreferrer">Release Notes</a>
               <button id="copyDownloadUrl" class="btn btn-secondary" type="button">Copy download link</button>
             </div>
-            <p class="notice">
-              <strong>No debug APK is published.</strong> The Android project currently has no production release signing keystore configured. Once a signed release APK is uploaded to GitHub Releases, its permanent URL, verified size, SHA-256 checksum, and download QR code will be published here.
-            </p>
           </article>
         </div>
 
         <p style="margin-top:24px; color:var(--text-muted); font-size:13.5px;">
-          Need help installing? Read the <a href="/guide">Installation Guide</a>. The download QR (for opening this page on your phone) is separate from the in-app pairing QR shown inside VEYRA Receiver on Windows.
+          Need help installing? Read the <a href="/guide">Installation Guide</a>. The in-app pairing QR code is displayed inside VEYRA Receiver on Windows.
         </p>
       </div>
     </section>
