@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>VEYRA — Wireless Android-to-Windows Screen Casting</title>
-  <meta name="description" content="Mirror your Android screen wirelessly to your Windows PC over local Wi-Fi with WebRTC, QR pairing, and restrained remote media controls." />
-  <meta property="og:title" content="VEYRA — Wireless Android-to-Windows Screen Casting" />
-  <meta property="og:description" content="Local-first wireless screen casting from Android to Windows with WebRTC H.264, QR pairing, and optional remote controls." />
+  <title>VEYRA — Your phone. On the big screen.</title>
+  <meta name="description" content="Bring your Android experience to your Windows PC. Wirelessly and effortlessly." />
+  <meta property="og:title" content="VEYRA — Your phone. On the big screen." />
+  <meta property="og:description" content="Bring your Android experience to your Windows PC. Wirelessly and effortlessly." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="/assets/favicon.ico" />
   <link rel="stylesheet" href="/styles.css" />
@@ -15,96 +15,138 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/">
-        <img src="/assets/veyra-logo.png" alt="VEYRA logo" width="30" height="30" />
+        <img src="/assets/veyra-logo.png" alt="VEYRA" width="28" height="28" />
         <span>VEYRA</span>
       </a>
       <nav class="nav" aria-label="Primary navigation">
-        <a href="/" aria-current="page">Home</a>
-        <a href="/download">Download</a>
+        <a href="/" aria-current="page">Overview</a>
+        <a href="/download">Downloads</a>
         <a href="/guide">Guide</a>
         <a href="/about">About</a>
         <a href="/privacy">Privacy</a>
       </nav>
-      <button id="themeToggle" class="theme-btn" type="button">Theme: System</button>
     </div>
   </header>
 
   <main>
+    <!-- 1. HERO -->
     <section class="hero">
       <div class="container">
-        <span class="eyebrow">Android to Windows · Local Wi-Fi</span>
-        <h1>Wireless screen casting that stays out of your way.</h1>
-        <p class="lead">
-          VEYRA mirrors your Android screen directly to your Windows PC over your local network
-          using WebRTC. No cloud relay, no account sign-in, and no cables.
+        <span class="hero-badge">VEYRA · Android to Windows</span>
+        <h1>Your phone. On the big screen.</h1>
+        <p class="hero-sub">
+          Bring your Android experience to your Windows PC. Wirelessly and effortlessly.
         </p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="/download">Download VEYRA</a>
-          <a class="btn btn-secondary" href="/guide">Installation guide</a>
+          <a class="btn btn-primary" href="https://github.com/siddharthkadbhane-pixel/VEYRA/releases/download/v1.0.8/VEYRA-Windows-v1.0.0-Setup.exe" rel="noopener noreferrer">Download for Windows</a>
+          <a class="btn btn-secondary" href="https://github.com/siddharthkadbhane-pixel/VEYRA/releases/download/v1.0.8/VEYRA-Android-v1.0.8.apk" rel="noopener noreferrer">Get Android App</a>
+        </div>
+
+        <!-- 2. PRODUCT SHOWCASE -->
+        <div class="showcase-wrap" aria-label="Phone-to-laptop wireless casting preview">
+          <div class="devices-stage">
+            <div class="laptop">
+              <div class="laptop-screen">
+                <div class="mirror-content">
+                  <span class="mirror-pill">VEYRA Receiver · Live</span>
+                  <div class="mirror-title">A bigger screen.<br />A better experience.</div>
+                  <div class="mirror-bar"><span></span></div>
+                </div>
+              </div>
+              <div class="laptop-base"></div>
+            </div>
+            <div class="phone">
+              <div class="phone-screen">
+                <div class="mirror-content">
+                  <span class="mirror-pill">Casting</span>
+                  <div class="mirror-title">A bigger screen.</div>
+                  <div class="mirror-bar"><span></span></div>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="band">
+    <!-- 2b. PRODUCT SHOWCASE HEADLINE -->
+    <section class="section section-center">
       <div class="container">
-        <h2 class="section-title">Designed for everyday casting</h2>
-        <p class="section-sub">Only real, implemented capabilities — built to feel calm, direct, and predictable.</p>
-        <div class="grid-3">
-          <article class="card">
-            <h3>Fast local pairing</h3>
-            <p>Find your Windows PC on the same Wi-Fi network, scan the in-app QR code, or enter a single-use six-digit code. Every connection requires explicit approval on your PC.</p>
-          </article>
-          <article class="card">
-            <h3>WebRTC video stream</h3>
-            <p>Streams H.264 video directly over local Wi-Fi with Auto, Balanced, and Data Saver quality presets, preserving aspect ratio inside a clean Windows receiver.</p>
-          </article>
-          <article class="card">
-            <h3>Cinema &amp; fullscreen mode</h3>
-            <p>Press <span class="mono">F11</span> or double-click the receiver stage for a distraction-free fullscreen view with compact auto-hiding controls.</p>
-          </article>
-          <article class="card">
-            <h3>Remote media controls</h3>
-            <p>Control Play/Pause, ±10-second seek, and track navigation from your PC. Optional MediaSession access improves accuracy without reading notification text.</p>
-          </article>
-          <article class="card">
-            <h3>Optional touch control</h3>
-            <p>Enable Android Accessibility only if you want Back, Home, Recents, tap, and scroll control from your Windows PC. Basic casting never requires it.</p>
-          </article>
-          <article class="card">
-            <h3>Private by architecture</h3>
-            <p>Discovery, pairing, signalling, and video stay on your local network. Saved devices use revocable trust records with no cloud account required.</p>
-          </article>
+        <h2>A bigger screen. A better experience.</h2>
+        <p class="section-lead">
+          Your phone screen mirrors directly to your Windows PC over local Wi-Fi — crisp, responsive, and free of cables.
+        </p>
+
+        <!-- 3. HOW IT WORKS -->
+        <div class="steps-grid">
+          <div class="step-item">
+            <span class="step-num">1</span>
+            <h3>Open VEYRA on your PC.</h3>
+            <p>Launch VEYRA Receiver on Windows to display your pairing QR code and six-digit code.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-num">2</span>
+            <h3>Connect your Android phone.</h3>
+            <p>Scan the code or tap your PC on Wi-Fi, then approve the connection on your laptop.</p>
+          </div>
+          <div class="step-item">
+            <span class="step-num">3</span>
+            <h3>Enjoy your content on the big screen.</h3>
+            <p>Start casting in one tap and switch to Cinema Mode whenever you want zero distractions.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="band">
+    <!-- 4. FEATURES -->
+    <section class="section section-center">
       <div class="container">
-        <h2 class="section-title">Platform compatibility</h2>
-        <p class="section-sub">Built natively for both platforms.</p>
-        <div class="grid-2">
-          <article class="card">
-            <span class="pill">Android Sender</span>
-            <h3>Kotlin · Jetpack Compose</h3>
-            <p>Requires Android 10 (API 29) or newer on ARM64 (<span class="mono">arm64-v8a</span>). Supports portrait and landscape layouts plus System, Light, and Dark themes.</p>
-          </article>
-          <article class="card">
-            <span class="pill">Windows Receiver</span>
-            <h3>WPF · Microsoft WebView2</h3>
-            <p>Native Windows desktop receiver hosting a local WebView2 display stage, live diagnostics, device trust management, and synchronized Light and Dark themes.</p>
-          </article>
+        <h2>Built for effortless casting.</h2>
+        <p class="section-lead">Everything you need, without clutter.</p>
+        <div class="features-grid">
+          <div class="feature-item">
+            <h3>Wireless Casting</h3>
+            <p>Streams directly over your local Wi-Fi network with no cables and no cloud account.</p>
+          </div>
+          <div class="feature-item">
+            <h3>Smooth Streaming</h3>
+            <p>Hardware-accelerated H.264 video with Auto, Balanced, and Data Saver quality presets.</p>
+          </div>
+          <div class="feature-item">
+            <h3>Full Screen Experience</h3>
+            <p>Press F11 or double-click for Cinema Mode with aspect-ratio fit and auto-hiding controls.</p>
+          </div>
+          <div class="feature-item">
+            <h3>Easy Playback Controls</h3>
+            <p>Play/Pause, ±10-second seek, and track controls right from your Windows keyboard or HUD.</p>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- 5. DOWNLOAD SECTION -->
+    <section class="section section-center">
+      <div class="container">
+        <h2>Ready for a bigger screen?</h2>
+        <p class="section-lead">Download VEYRA for Windows and Android from GitHub Releases (v1.0.8).</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://github.com/siddharthkadbhane-pixel/VEYRA/releases/download/v1.0.8/VEYRA-Windows-v1.0.0-Setup.exe" rel="noopener noreferrer">Download for Windows</a>
+          <a class="btn btn-secondary" href="https://github.com/siddharthkadbhane-pixel/VEYRA/releases/download/v1.0.8/VEYRA-Android-v1.0.8.apk" rel="noopener noreferrer">Get Android App</a>
+        </div>
+        <p class="note">
+          <a href="/download">View checksums &amp; system requirements</a>
+        </p>
       </div>
     </section>
   </main>
 
+  <!-- 6. FOOTER -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>VEYRA · Local-first wireless screen casting</span>
+      <span>VEYRA</span>
       <div class="footer-links">
-        <a href="/download">Download</a>
-        <a href="/guide">Guide</a>
         <a href="/about">About</a>
+        <a href="/download">Downloads</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="https://github.com/siddharthkadbhane-pixel/VEYRA" rel="noopener noreferrer">GitHub</a>
       </div>

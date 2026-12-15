@@ -3,11 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Download — VEYRA</title>
-  <meta name="description" content="Download VEYRA for Windows and Android from GitHub Releases. Verified versions, system requirements, and SHA-256 checksums." />
-  <meta property="og:title" content="Download — VEYRA" />
-  <meta property="og:description" content="Official VEYRA download links for Windows Receiver and Android APK." />
-  <meta property="og:type" content="website" />
+  <title>Downloads — VEYRA</title>
+  <meta name="description" content="Download VEYRA for Windows and Android. Verified versions, SHA-256 checksums, and system requirements." />
   <link rel="icon" href="/assets/favicon.ico" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
@@ -15,85 +12,67 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/">
-        <img src="/assets/veyra-logo.png" alt="VEYRA logo" width="30" height="30" />
+        <img src="/assets/veyra-logo.png" alt="VEYRA" width="28" height="28" />
         <span>VEYRA</span>
       </a>
       <nav class="nav" aria-label="Primary navigation">
-        <a href="/">Home</a>
-        <a href="/download" aria-current="page">Download</a>
+        <a href="/">Overview</a>
+        <a href="/download" aria-current="page">Downloads</a>
         <a href="/guide">Guide</a>
         <a href="/about">About</a>
         <a href="/privacy">Privacy</a>
       </nav>
-      <button id="themeToggle" class="theme-btn" type="button">Theme: System</button>
     </div>
   </header>
 
   <main>
     <div class="container page-head">
-      <h1>Download VEYRA</h1>
-      <p class="lead">Install the receiver on your Windows PC and the sender on your Android phone via GitHub Releases (<span class="mono">v1.0.8</span>).</p>
+      <h1>Ready for a bigger screen?</h1>
+      <p>Download VEYRA Receiver for Windows and the VEYRA sender app for Android.</p>
     </div>
 
-    <section class="band" style="border-top:none; padding-top:0;">
+    <section class="section" style="border-top:none; padding-top:16px;">
       <div class="container">
         <div class="grid-2">
-          <!-- Windows -->
-          <article class="card">
-            <span class="pill warning">GitHub Release · Unsigned EXE</span>
-            <h2>VEYRA Receiver for Windows</h2>
-            <p>Native WPF desktop receiver with WebView2 video stage, QR pairing, Cinema Mode, and device management.</p>
+          <article class="panel">
+            <h2>VEYRA for Windows</h2>
+            <p>Native Windows receiver with Cinema Mode, QR pairing, and keyboard playback controls.</p>
             <div class="spec-list">
-              <div class="spec-row"><span>App version</span><span class="mono">1.0.0</span></div>
+              <div class="spec-row"><span>Version</span><span class="mono">1.0.0</span></div>
               <div class="spec-row"><span>Platform</span><span>Windows 10/11 (win-x64)</span></div>
-              <div class="spec-row"><span>Requires</span><span>.NET 11 Desktop + WebView2</span></div>
-              <div class="spec-row"><span>Installer size</span><span class="mono">1.55 MB (1,626,112 B)</span></div>
+              <div class="spec-row"><span>Requirements</span><span>.NET 11 Desktop + WebView2</span></div>
+              <div class="spec-row"><span>Size</span><span class="mono">1.55 MB</span></div>
               <div class="spec-row"><span>SHA-256</span><span class="mono">D220E6B76B8BCB3C02928E80F14F1B24B3D71451B6BD3265513F6615726C054E</span></div>
-              <div class="spec-row"><span>Microsoft Store</span><span>Coming Soon (postponed)</span></div>
             </div>
-            <div class="cta-row" style="margin-top:0;">
-              <a class="btn btn-primary" href="https://github.com/siddharthkadbhane-pixel/VEYRA/releases/download/v1.0.8/VEYRA-Windows-v1.0.0-Setup.exe" rel="noopener noreferrer">Download Windows Setup</a>
-            </div>
-            <p class="notice">
-              <strong>Unsigned installer:</strong> Windows Defender SmartScreen may show <em>"Windows protected your PC"</em> on first run. Click <strong>More info → Run anyway</strong>. Microsoft Store publishing is postponed.
-            </p>
+            <a class="btn btn-primary" href="https://github.com/siddharthkadbhane-pixel/VEYRA/releases/download/v1.0.8/VEYRA-Windows-v1.0.0-Setup.exe" rel="noopener noreferrer">Download for Windows</a>
+            <p class="note">Unsigned installer: if SmartScreen appears, choose <strong>More info → Run anyway</strong>. Microsoft Store listing is postponed.</p>
           </article>
 
-          <!-- Android -->
-          <article class="card">
-            <span class="pill success">Signed Release · v1.0.8</span>
+          <article class="panel">
             <h2>VEYRA for Android</h2>
-            <p>Native Kotlin + Jetpack Compose sender for discovering, pairing, and mirroring your Android screen over local Wi-Fi.</p>
+            <p>Wireless screen-casting sender for Android 10 and newer.</p>
             <div class="spec-list">
               <div class="spec-row"><span>Package ID</span><span class="mono">com.universalcast.app</span></div>
               <div class="spec-row"><span>Version</span><span class="mono">1.0.8 (code 18)</span></div>
               <div class="spec-row"><span>Minimum Android</span><span>Android 10 (API 29)</span></div>
               <div class="spec-row"><span>Architecture</span><span class="mono">arm64-v8a</span></div>
-              <div class="spec-row"><span>APK file size</span><span class="mono">16.25 MB (17,044,543 B)</span></div>
+              <div class="spec-row"><span>Size</span><span class="mono">16.25 MB</span></div>
               <div class="spec-row"><span>SHA-256</span><span class="mono">B6A6CA9CC92A6E45DC960229966AA9C703FA43EA5854BF0E444E0FBE34AC4C92</span></div>
             </div>
-            <div class="cta-row" style="margin-top:0;">
-              <a class="btn btn-primary" href="https://github.com/siddharthkadbhane-pixel/VEYRA/releases/download/v1.0.8/VEYRA-Android-v1.0.8.apk" rel="noopener noreferrer">Download Android APK</a>
-              <a class="btn btn-secondary" href="https://github.com/siddharthkadbhane-pixel/VEYRA/releases/tag/v1.0.8" rel="noopener noreferrer">Release Notes</a>
-              <button id="copyDownloadUrl" class="btn btn-secondary" type="button">Copy download link</button>
-            </div>
+            <a class="btn btn-primary" href="https://github.com/siddharthkadbhane-pixel/VEYRA/releases/download/v1.0.8/VEYRA-Android-v1.0.8.apk" rel="noopener noreferrer">Get Android App</a>
+            <p class="note">Need setup help? Read the <a href="/guide">Installation Guide</a>.</p>
           </article>
         </div>
-
-        <p style="margin-top:24px; color:var(--text-muted); font-size:13.5px;">
-          Need help installing? Read the <a href="/guide">Installation Guide</a>. The in-app pairing QR code is displayed inside VEYRA Receiver on Windows.
-        </p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>VEYRA · Local-first wireless screen casting</span>
+      <span>VEYRA</span>
       <div class="footer-links">
-        <a href="/">Home</a>
-        <a href="/guide">Guide</a>
         <a href="/about">About</a>
+        <a href="/download">Downloads</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="https://github.com/siddharthkadbhane-pixel/VEYRA" rel="noopener noreferrer">GitHub</a>
       </div>

@@ -4,10 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>About — VEYRA</title>
-  <meta name="description" content="About VEYRA — a calm, local-first Android-to-Windows wireless screen casting app." />
-  <meta property="og:title" content="About — VEYRA" />
-  <meta property="og:description" content="Learn what VEYRA is, its local-first design philosophy, and supported platforms." />
-  <meta property="og:type" content="website" />
+  <meta name="description" content="About VEYRA — wireless Android-to-Windows screen casting over local Wi-Fi." />
   <link rel="icon" href="/assets/favicon.ico" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
@@ -15,60 +12,52 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="/">
-        <img src="/assets/veyra-logo.png" alt="VEYRA logo" width="30" height="30" />
+        <img src="/assets/veyra-logo.png" alt="VEYRA" width="28" height="28" />
         <span>VEYRA</span>
       </a>
       <nav class="nav" aria-label="Primary navigation">
-        <a href="/">Home</a>
-        <a href="/download">Download</a>
+        <a href="/">Overview</a>
+        <a href="/download">Downloads</a>
         <a href="/guide">Guide</a>
         <a href="/about" aria-current="page">About</a>
         <a href="/privacy">Privacy</a>
       </nav>
-      <button id="themeToggle" class="theme-btn" type="button">Theme: System</button>
     </div>
   </header>
 
   <main>
     <div class="container page-head">
       <h1>About VEYRA</h1>
-      <p class="lead">A straightforward wireless screen-casting app built around local-network simplicity.</p>
+      <p>Designed to make wireless screen casting between Android and Windows feel effortless.</p>
     </div>
 
     <div class="container prose">
       <h2>What VEYRA is</h2>
       <p>
-        VEYRA pairs an Android sender app with a native Windows receiver so you can mirror your phone screen to a larger laptop or desktop display over your local Wi-Fi network.
+        VEYRA is a local-network screen-casting application pairing a native Android sender with a native Windows receiver. Your phone's display streams directly to your PC over Wi-Fi without cloud accounts or cables.
       </p>
 
       <h2>Design philosophy</h2>
       <ul>
-        <li><strong>Local first:</strong> Discovery, pairing, signalling, and WebRTC video stay directly between your devices on the local network.</li>
-        <li><strong>Video first:</strong> Quiet interfaces, consistent Light and Dark themes, and an unobstructed Cinema Mode keep the focus on your content.</li>
-        <li><strong>Honest controls:</strong> Connection states separate pairing, connected, waiting for video, and active casting. Optional permissions are never forced at startup.</li>
-        <li><strong>Revocable trust:</strong> Remembered devices can be removed at any time from either Android or Windows.</li>
+        <li><strong>Local first:</strong> Discovery, pairing, signalling, and video stay on your own Wi-Fi network.</li>
+        <li><strong>Video first:</strong> Clean interfaces and Cinema Mode keep the focus on what you are watching.</li>
+        <li><strong>Explicit trust:</strong> Every connection requires approval, and remembered devices can be removed at any time.</li>
       </ul>
 
       <h2>Supported platforms</h2>
       <ul>
-        <li><strong>Android:</strong> Kotlin + Jetpack Compose, Android 10 (API 29) and newer, <span class="mono">arm64-v8a</span>.</li>
-        <li><strong>Windows:</strong> Native WPF desktop receiver with embedded Microsoft WebView2 video stage.</li>
+        <li><strong>Android:</strong> Android 10 (API 29) and newer (<span class="mono">arm64-v8a</span>).</li>
+        <li><strong>Windows:</strong> Windows 10 and Windows 11 (x64) with Microsoft Edge WebView2.</li>
       </ul>
-
-      <h2>Known scope</h2>
-      <p>
-        VEYRA currently focuses on video-only screen casting over local Wi-Fi. It does not require USB or ADB for normal use, does not include screen recording, and respects Android DRM/protected-surface restrictions.
-      </p>
     </div>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>VEYRA · Local-first wireless screen casting</span>
+      <span>VEYRA</span>
       <div class="footer-links">
-        <a href="/">Home</a>
-        <a href="/download">Download</a>
-        <a href="/guide">Guide</a>
+        <a href="/about">About</a>
+        <a href="/download">Downloads</a>
         <a href="/privacy">Privacy Policy</a>
         <a href="https://github.com/siddharthkadbhane-pixel/VEYRA" rel="noopener noreferrer">GitHub</a>
       </div>
