@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — VEYRA</title>
+  <meta name="description" content="How VEYRA handles local networking, Android permissions, optional MediaSession and Accessibility access, and pairing records." />
+  <meta property="og:title" content="Privacy Policy — VEYRA" />
+  <meta property="og:description" content="Code-verified privacy policy for VEYRA on Android and Windows." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/assets/favicon.ico" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/veyra-logo.png" alt="VEYRA logo" width="30" height="30" />
+        <span>VEYRA</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <a href="/download">Download</a>
+        <a href="/guide">Guide</a>
+        <a href="/about">About</a>
+        <a href="/privacy" aria-current="page">Privacy</a>
+      </nav>
+      <button id="themeToggle" class="theme-btn" type="button">Theme: System</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="container page-head">
+      <h1>Privacy policy</h1>
+      <p class="lead">This policy reflects the actual Android and Windows VEYRA implementation.</p>
+    </div>
+
+    <div class="container prose">
+      <h2>Network communication</h2>
+      <p>
+        VEYRA communicates directly between your Android phone and your Windows PC over your local Wi-Fi or hotspot network using mDNS / UDP discovery, WebSocket signalling, and WebRTC (ICE + DTLS-SRTP) video transport. VEYRA does not require an account and does not route your screen stream through a cloud relay server.
+      </p>
+
+      <h2>Android permissions</h2>
+      <ul>
+        <li><strong>Internet, Network &amp; Wi-Fi state / Multicast:</strong> Required to discover your Windows receiver and stream video over local Wi-Fi.</li>
+        <li><strong>Camera (on demand):</strong> Used solely to scan the pairing QR code displayed inside VEYRA Receiver on Windows.</li>
+        <li><strong>MediaProjection (each session):</strong> Requested by Android every time you start casting so you stay in control of what is shared.</li>
+        <li><strong>Foreground service &amp; Notifications (Android 13+):</strong> Keeps an active casting session running visibly and allows stopping it from the notification shade.</li>
+      </ul>
+
+      <h2>Optional Notification Access (MediaSession)</h2>
+      <p>
+        VEYRA includes an optional <span class="mono">NotificationListenerService</span> (<span class="mono">VeyraMediaListenerService</span>) solely to access Android's <span class="mono">MediaSessionManager</span> for exact Play/Pause, ±10-second seek, and track controls. Its <span class="mono">onNotificationPosted</span> and <span class="mono">onNotificationRemoved</span> handlers are intentionally empty — VEYRA does <strong>not</strong> read, store, log, or transmit notification text, titles, or extras. Basic casting works without granting this permission.
+      </p>
+
+      <h2>Optional Accessibility Service (Remote Control)</h2>
+      <p>
+        VEYRA includes an optional <span class="mono">AccessibilityService</span> (<span class="mono">VeyraInputService</span>) so your paired Windows PC can send tap, swipe, scroll, Back, Home, and Recent Apps actions during casting. It does not read screen contents, and basic casting works without enabling it.
+      </p>
+
+      <h2>Device pairing &amp; local storage</h2>
+      <ul>
+        <li>Pairing QR tokens and six-digit codes are single-use and short-lived.</li>
+        <li>Remembered devices store revocable local trust records (for example, hashed trust identifiers on Windows and paired-device entries on Android) strictly inside app-private storage.</li>
+        <li>Removing a paired device deletes its stored trust record and terminates any active connection.</li>
+        <li>UI theme preference (<span class="mono">System</span> / <span class="mono">Light</span> / <span class="mono">Dark</span>) is stored locally on the device (and in <span class="mono">localStorage</span> on this website).</li>
+      </ul>
+
+      <h2>Recording, telemetry &amp; DRM</h2>
+      <p>
+        VEYRA does not record video to disk, does not include third-party analytics or crash-reporting SDKs in the app, and does not bypass Android DRM or protected-surface restrictions.
+      </p>
+
+      <h2>This website</h2>
+      <p>
+        This static website does not require sign-in, uses no cookies or tracking scripts, and stores only your chosen theme preference in your browser's <span class="mono">localStorage</span>.
+      </p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>VEYRA · Local-first wireless screen casting</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/download">Download</a>
+        <a href="/guide">Guide</a>
+        <a href="/about">About</a>
+        <a href="https://github.com/siddharthkadbhane-pixel/VEYRA" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Installation Guide — VEYRA</title>
+  <meta name="description" content="Step-by-step installation guide for VEYRA on Android and Windows." />
+  <meta property="og:title" content="Installation Guide — VEYRA" />
+  <meta property="og:description" content="How to install VEYRA on Android and Windows and connect over local Wi-Fi." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="/assets/favicon.ico" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img src="/assets/veyra-logo.png" alt="VEYRA logo" width="30" height="30" />
+        <span>VEYRA</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="/">Home</a>
+        <a href="/download">Download</a>
+        <a href="/guide" aria-current="page">Guide</a>
+        <a href="/about">About</a>
+        <a href="/privacy">Privacy</a>
+      </nav>
+      <button id="themeToggle" class="theme-btn" type="button">Theme: System</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="container page-head">
+      <h1>Installation guide</h1>
+      <p class="lead">Follow these steps to install VEYRA on your phone and PC, then pair them securely over your local network.</p>
+    </div>
+
+    <section class="band" style="border-top:none; padding-top:0;">
+      <div class="container">
+        <div class="grid-2">
+          <article class="card">
+            <span class="pill">Android</span>
+            <h2>Install on Android</h2>
+            <ol class="steps">
+              <li><strong>Open the official download page</strong> on your Android phone (<a href="/download">/download</a>).</li>
+              <li><strong>Download the signed APK</strong> once the production release is published on GitHub Releases.</li>
+              <li><strong>Allow installation from the source</strong> (for example, your browser) if Android prompts you.</li>
+              <li><strong>Confirm installation</strong> and verify the app name is VEYRA (<span class="mono">com.universalcast.app</span>).</li>
+              <li><strong>Open VEYRA</strong> on your phone. Permissions are requested only when you use the feature that needs them.</li>
+              <li><strong>Pair with your PC</strong> using Find my laptop, the in-app QR scanner, or the six-digit pairing code.</li>
+            </ol>
+          </article>
+
+          <article class="card">
+            <span class="pill">Windows</span>
+            <h2>Install on Windows</h2>
+            <ol class="steps">
+              <li><strong>Open Microsoft Store</strong> once the official VEYRA Receiver listing is published.</li>
+              <li><strong>Download and install VEYRA Receiver</strong> on your Windows PC.</li>
+              <li><strong>Launch VEYRA</strong>, allow Private Wi-Fi access if Windows Firewall prompts you, and approve the incoming pairing request from your phone.</li>
+            </ol>
+            <p class="notice">
+              <strong>Two different QR codes:</strong> The download QR code (shown on this website once the signed APK is published) only opens the Android download page. The <strong>pairing QR code</strong> is displayed inside the Windows VEYRA Receiver app and is used to connect your phone and PC.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>VEYRA · Local-first wireless screen casting</span>
+      <div class="footer-links">
+        <a href="/">Home</a>
+        <a href="/download">Download</a>
+        <a href="/about">About</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="https://github.com/siddharthkadbhane-pixel/VEYRA" rel="noopener noreferrer">GitHub</a>
+      </div>
+    </div>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>
